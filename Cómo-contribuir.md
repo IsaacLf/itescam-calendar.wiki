@@ -32,7 +32,7 @@ cd itescam-calendar
 composer install
 ```
 #### Configurar la base de datos
-Cuando se finaliza el proceso de `composer install`, debería automáticamente generarse el archivo `.env` mediante un comando que copia el `.envexample` a un nuevo archivo `.env` (que no se versiona por default en git).
+Cuando se finaliza el proceso de `composer install`, debería automáticamente generarse el archivo `.env` mediante un comando que copia el `.env.example` a un nuevo archivo `.env` (que no se versiona por default en git).
 
 🔴**OJO:** Si el comando de arriba no se logra finalizar correctamente hay que seguir uno que otro paso extra, favor de abrir un problema ([issue](https://help.github.com/en/articles/creating-an-issue)) comentando los detalles del problema, para que de esa manera se dé la solución
 
@@ -67,3 +67,8 @@ cd itescam-calendar
 yarn watch
 ```
 👁**Nota:** Para poder ver reflejados los cambios en los assets es necesario iniciar el constructor incremental de `gulp`, por ejemplo para cualquier cambio en la carpeta `resources/assets/`, ya sea para hacerle cambios a archivos `.vue`, `.ts`, o `.scss`, ya que estos requieren ser compilados y empaquetados para terminar en la carpeta `public`, dependiendo de la configuración especificada en el archivo `gulpfile.js`
+
+### Corriendo el servidor
+Hay dos maneras posibles en las cuales se puede probar la página:
+* Mediante el comando `php artisan serve`
+* Poniendo el proyecto en el directorio `htdocs` de XAMPP
