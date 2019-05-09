@@ -8,6 +8,8 @@ Necesitarás tener las siguientes herramientas para descargar e instalar el proy
 * [PHP y MySQL](https://www.apachefriends.org/es/download.html), el link hace referencia a XAMPP porque este ya contiene empaquetado ambos (`PHP` y `MySQL` + `Apache`), pero para `PHP` la version requerida es `>= 5.3.*`, `< 7.3`
 * [Composer](https://getcomposer.org/download/), version `>= 1.6.5`
 
+💬**Recomendación**: Se recomienda desarrollar la app en [VSCode](https://code.visualstudio.com/) por la integración directa con GitHub y Typescript.
+
 ## Construye localmente y prueba
 ### Obteniendo el código fuente
 Primero [bifurca](https://help.github.com/en/articles/fork-a-repo) el repositorio para que de esa manera puedas crear [pull requests](https://help.github.com/en/articles/about-pull-requests). Luego clona el repositorio localmente:
