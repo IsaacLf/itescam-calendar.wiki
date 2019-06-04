@@ -5,7 +5,7 @@ Necesitarás tener las siguientes herramientas para descargar e instalar el proy
 * [Git](https://git-scm.com/)
 * [NodeJS](https://nodejs.org/en/), __x64__, version `>= 10.14.1`,`< 11.0.0`
 * [Yarn](https://yarnpkg.com/en/), puede seguir la [guía de instalación](https://yarnpkg.com/en/) o instalarlo directamente con `npm` con el comando `npm install -g yarn`
-* [PHP y MySQL](https://www.apachefriends.org/es/download.html), el link hace referencia a XAMPP porque este ya contiene empaquetado ambos (`PHP` y `MySQL` + `Apache`), pero para `PHP` la version requerida es `>= 5.3.*`, `< 7.3`
+* [PHP y MySQL](https://www.apachefriends.org/es/download.html), el link hace referencia a XAMPP porque este ya contiene empaquetado ambos (`PHP` y `MySQL` + `Apache`), pero para `PHP` la version requerida es `>= 5.6.4`, `< 7.3`
 * [Composer](https://getcomposer.org/download/), version `>= 1.6.5`
 
 💬**Recomendación**: Se recomienda desarrollar la app en [VSCode](https://code.visualstudio.com/) por la integración directa con GitHub y Typescript.
